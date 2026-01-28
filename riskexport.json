@@ -1,0 +1,248 @@
+{
+  "info": {
+    "name": "Risk Export Demo (xlsx downloads)",
+    "_postman_id": "c6c9f3c0-8f4d-4e6b-8f0b-1f2a51b0b2a1",
+    "description": "SpringBoot EasyExcel export endpoints for testing downloads.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "IP Analysis - export xlsx",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/ip-analysis/export-xlsx?searchIP=&searchCountry=&sortBy=&sortOrder=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "ip-analysis", "export-xlsx" ],
+          "query": [
+            { "key": "searchIP", "value": "" },
+            { "key": "searchCountry", "value": "" },
+            { "key": "sortBy", "value": "" },
+            { "key": "sortOrder", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Country Mismatch - export xlsx",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/country-mismatch/export-xlsx?search=&sortBy=&sortOrder=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "country-mismatch", "export-xlsx" ],
+          "query": [
+            { "key": "search", "value": "" },
+            { "key": "sortBy", "value": "" },
+            { "key": "sortOrder", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Device Multi-Account (CID) - export xlsx",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/device-multi-account/export-xlsx?searchDevice=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "device-multi-account", "export-xlsx" ],
+          "query": [
+            { "key": "searchDevice", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Large Transaction - export xlsx",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/large-transaction/export-xlsx?startDate=2026-01-01&endDate=2026-01-28&search=&sortBy=&sortOrder=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "large-transaction", "export-xlsx" ],
+          "query": [
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "search", "value": "" },
+            { "key": "sortBy", "value": "" },
+            { "key": "sortOrder", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Customer Risk - export xlsx",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/customer-risk/export-xlsx?riskLevel=&startDate=2026-01-01&endDate=2026-01-28&search=&sortBy=&sortOrder=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "customer-risk", "export-xlsx" ],
+          "query": [
+            { "key": "riskLevel", "value": "" },
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "search", "value": "" },
+            { "key": "sortBy", "value": "" },
+            { "key": "sortOrder", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trading Behavior - DAILY_LOTS",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/trading-behavior/export-xlsx?rule=DAILY_LOTS&startDate=2026-01-01&endDate=2026-01-28&minLotsThreshold=&minOrdersThreshold=&minOrdersPerHour=&minHoldingDays=&maxExecutionTimeSeconds=&search=&sortBy=&sortOrder=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "trading-behavior", "export-xlsx" ],
+          "query": [
+            { "key": "rule", "value": "DAILY_LOTS" },
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "minLotsThreshold", "value": "" },
+            { "key": "minOrdersThreshold", "value": "" },
+            { "key": "minOrdersPerHour", "value": "" },
+            { "key": "minHoldingDays", "value": "" },
+            { "key": "maxExecutionTimeSeconds", "value": "" },
+            { "key": "search", "value": "" },
+            { "key": "sortBy", "value": "" },
+            { "key": "sortOrder", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trading Behavior - DAILY_ORDERS",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/trading-behavior/export-xlsx?rule=DAILY_ORDERS&startDate=2026-01-01&endDate=2026-01-28&minOrdersThreshold=20&search=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "trading-behavior", "export-xlsx" ],
+          "query": [
+            { "key": "rule", "value": "DAILY_ORDERS" },
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "minOrdersThreshold", "value": "20" },
+            { "key": "search", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trading Behavior - HOURLY_ORDERS",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/trading-behavior/export-xlsx?rule=HOURLY_ORDERS&startDate=2026-01-01&endDate=2026-01-28&minOrdersPerHour=10&search=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "trading-behavior", "export-xlsx" ],
+          "query": [
+            { "key": "rule", "value": "HOURLY_ORDERS" },
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "minOrdersPerHour", "value": "10" },
+            { "key": "search", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trading Behavior - LONG_HOLDING",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/trading-behavior/export-xlsx?rule=LONG_HOLDING&startDate=2026-01-01&endDate=2026-01-28&minHoldingDays=3&search=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "trading-behavior", "export-xlsx" ],
+          "query": [
+            { "key": "rule", "value": "LONG_HOLDING" },
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "minHoldingDays", "value": "3" },
+            { "key": "search", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trading Behavior - ULTRA_FAST",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/trading-behavior/export-xlsx?rule=ULTRA_FAST&startDate=2026-01-01&endDate=2026-01-28&maxExecutionTimeSeconds=1&search=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "trading-behavior", "export-xlsx" ],
+          "query": [
+            { "key": "rule", "value": "ULTRA_FAST" },
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "maxExecutionTimeSeconds", "value": "1" },
+            { "key": "search", "value": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trading Order Details - export xlsx",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "*/*" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/risk/trading-behavior/order-details/export-xlsx?tradingAccount=MT5-200000&customerName=John%20Smith&startDate=2026-01-01&endDate=2026-01-28&sortBy=&sortOrder=",
+          "host": [ "{{baseUrl}}" ],
+          "path": [ "api", "risk", "trading-behavior", "order-details", "export-xlsx" ],
+          "query": [
+            { "key": "tradingAccount", "value": "MT5-200000" },
+            { "key": "customerName", "value": "John%20Smith" },
+            { "key": "startDate", "value": "2026-01-01" },
+            { "key": "endDate", "value": "2026-01-28" },
+            { "key": "sortBy", "value": "" },
+            { "key": "sortOrder", "value": "" }
+          ]
+        }
+      }
+    }
+  ]
+}
